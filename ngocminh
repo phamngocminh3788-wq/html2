@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ngọc Minh</title>
+    <style>
+        /* CSS mặc định */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif; /* Đổi font nhìn hiện đại hơn */
+            line-height: 1.6;
+            padding: 20px;
+            color: #333;
+            background-color: #f9f9f9; /* Đổi nền xám nhẹ cho dịu mắt */
+            max-width: 800px; /* Giới hạn chiều rộng trang để dễ đọc */
+            margin: 0 auto;
+        }
+
+        .intro-header {
+            margin-bottom: 20px;
+            text-align: center; /* Căn giữa phần giới thiệu đầu trang */
+            padding: 20px 0;
+        }
+
+        /* Ảnh đại diện tròn, không bị méo */
+        .avatar {
+            width: 180px;
+            height: 180px; 
+            object-fit: cover;
+            background-color: #ccc;
+            margin-bottom: 15px;
+            border-radius: 50%; /* Làm avatar tròn */
+            border: 3px solid #0056d2;
+        }
+
+        /* Ứng dụng CSS Grid hiển thị hàng ngang trên màn hình lớn */
+        .sports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .sport-item {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .sport-img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        /* Ô nhập câu hỏi */
+        textarea {
+            width: 100%;
+            height: 80px;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Đảm bảo padding không làm tràn khung */
+            resize: vertical; /* Chỉ cho kéo giãn theo chiều dọc */
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: #0056d2;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #003d99;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        h2 {
+            color: #0056d2;
+            margin-top: 0; /* Reset margin top vì section đã có padding */
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="intro-header">
+        <img class="avatar" src="9f54edeb-efde-4b02-b21f-eccff7c58cdf.jpg" alt="Ảnh cá nhân Ngọc Minh">
+        <h1>Xin chào các bạn, mình là Ngọc Minh</h1>
+        <p>Mình sinh năm 2007 và đang sống tại TPHCM</p>
+    </div>
+
+    <section>
+        <p><em>Đây là một bài tập về thiết kế web trên Coursera.</em></p>
+        <blockquote>"Mình tạo trang web nhỏ này để tự giới thiệu bản thân với mọi người"</blockquote>
+        
+        <h2>Một số thông tin cá nhân</h2>
+        <p>Mình là một sinh viên năm nhất của trường Đại Học FPT.</p>
+        <p>Mình đang học chuyên ngành Kỹ Thuật Phần Mềm và có đam mê với lĩnh vực trí tuệ nhân tạo và phát triển phần mềm.</p>
+        <p>Trong thời gian học tập, mình đã tham gia vào nhiều dự án và được hỗ trợ rất nhiều về lĩnh vực chuyên ngành, điều này giúp mình phát triển kỹ năng lập trình và làm việc nhóm.</p>
+    </section>
+
+    <section>
+        <h2>Một số sở thích cá nhân</h2>
+        <ul>
+            <li>Đi ăn</li>
+            <li>Chơi game</li>
+            <li>Thể thao (bóng đá, bóng bàn, pickleball)</li>
+        </ul>
+
+        <div class="sports-grid">
+            <div class="sport-item">
+                <img class="sport-img" src="https://n7media.coolmate.me/image/March2025/bong-da-la-mon-the-thao-dong-doi_82.jpg" alt="Bóng đá">
+                <p><strong>Bóng đá</strong></p>
+            </div>
+            <div class="sport-item">
+                <img class="sport-img" src="https://thethaothienlong.vn/wp-content/uploads/2022/08/cac-loai-bong-ban-1.jpg" alt="Bóng bàn">
+                <p><strong>Bóng bàn</strong></p>
+            </div>
+            <div class="sport-item">
+                <img class="sport-img" src="https://static.foxnews.com/foxnews.com/content/uploads/2024/07/pickleball-paddle-court.jpg" alt="Pickleball">
+                <p><strong>Pickleball</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Thông tin liên lạc cá nhân</h2>
+        <p><strong>Số điện thoại:</strong> 0901234567</p>
+        <p><strong>Email:</strong> abcxyz@gmail.com</p>
+        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/pham.minh.243906" target="_blank">Phạm Minh</a></p>
+
+        <form onsubmit="alert('Cảm ơn bạn đã đặt câu hỏi!'); return false;">
+            <label for="user-question"><h2>Bạn còn có câu hỏi gì về mình không?</h2></label>
+            <textarea id="user-question" placeholder="Nhập câu hỏi của bạn vào đây..."></textarea>
+            <br>
+            <button type="submit">Gửi câu hỏi</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Bản quyền thuộc về Ngọc Minh</p>
+    </footer>
+
+</body>
+</html>
